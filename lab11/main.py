@@ -72,5 +72,6 @@ axes[1].set_ylabel("Студенты, чел.")
 axes[1].set_ylim(0, 40)
 
 fig.suptitle("Данные студенческого кампуса")
+plt.tight_layout()
 fig.savefig(charts / "05_two_panels.png")
 plt.close(fig)
